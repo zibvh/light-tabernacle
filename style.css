@@ -1,4 +1,4 @@
-/* Reset default margins and paddings */
+
 * {
     margin: 0;
     padding: 0;
@@ -9,7 +9,7 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Body styling */
+
 body {
     background-color: rgb(58, 55, 55);
     color: antiquewhite;
@@ -17,7 +17,7 @@ body {
     line-height: 1.6;
 }
 
-/* Header styling */
+
 .header {
     display: flex;
     position: sticky;
@@ -26,8 +26,8 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 10px 20px;
-    background-color: rgba(40, 40, 40, 0.8); /* Changed to semi-transparent */
-    backdrop-filter: blur(3px); /* Add blur effect for better readability */
+    background-color: rgba(40, 40, 40, 0.8); 
+    backdrop-filter: blur(3px); 
 }
 
 .header img {
@@ -93,20 +93,20 @@ body {
     }
 }
 
-/* Hero section styling */
+
 .hero {
     display: flex;
-    background: url(/edwin-andrade-6liebVeAfrY-unsplash.jpg);
+    background: url(edwin-andrade-6liebVeAfrY-unsplash.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
     flex-direction: column;
-    justify-content: center; /* Center vertically */
-    align-items: center; /* Center horizontally */
-    min-height: 100vh; /* Ensure full viewport height */
-    text-align: center; /* Center text within the hero */
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    text-align: center; 
     font-family: Georgia, 'Times New Roman', Times, serif;
-    gap: -55px; /* Adjust spacing between child elements */
+    gap: -55px; 
 }
 
 .hero h2 {
@@ -129,15 +129,15 @@ body {
 .hero p {
     font-size: 1.1rem;
     color: lightgray;
-    margin-bottom: 1em; /* Reduced margin */
+    margin-bottom: 1em;
 }
 
 .hero h1 {
     font-size: 3.65em;
-    margin-bottom: 0.5em; /* Reduced margin */
+    margin-bottom: 0.5em; 
 }
 
-/* About section styling */
+
 .about {
     font-family: poppins, sans-serif;
   padding: 2em;
@@ -207,7 +207,7 @@ body {
 #specials {
     text-align: center;
     padding: 2em 0;
-    min-height: auto; /* Override the section min-height */
+    min-height: auto; 
     background-color: rgb(40, 40, 40);
     color: antiquewhite;
     font-family: agbalumo, sans-serif;
@@ -225,7 +225,6 @@ footer {
     margin-top: 2em;
 }
 
-/* Contact section styling */
 .contact {
     padding: 4em 2em;
 }
@@ -323,7 +322,7 @@ contact-info li:last-child {
     color: #eee5e5;
 }
 
-/* Gallery section styling */
+
 .gallery {
     padding: 4em 2em;
     background-color: rgb(45, 43, 43);
@@ -368,7 +367,7 @@ contact-info li:last-child {
     grid-column: span 2;
 }
 
-/* Responsive adjustments */
+
 @media (max-width: 768px) {
     .gallery-item.video {
         grid-column: auto;
@@ -379,7 +378,6 @@ contact-info li:last-child {
     }
 }
 
-/* Add at the end of your existing CSS */
 .reveal {
     opacity: 0;
     transform: translateY(50px);
@@ -403,7 +401,7 @@ contact-info li:last-child {
     transform: translateY(0);
 }
 
-/* Social media links styling */
+
 .social-links {
     display: flex;
     justify-content: center;
